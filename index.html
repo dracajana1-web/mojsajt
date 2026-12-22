@@ -1,3 +1,40 @@
-<html>
-<h1> 22.12.2026 je danasnji datum</h1>
+<!DOCTYPE html>
+<html lang="sr-Latn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>22.12.2026 je danasnji datum</title>
+<style>
+  /* Boje sajta: promeni ih ovde */
+  :root {
+    --pozadina: #0f3d3e;
+    --tekst: #f4efe1;
+    --datum: #ffc145;
+    --traka: #ff6b5e;
+  }
+  body {
+    margin: 0;
+    min-height: 100vh;
+    box-sizing: border-box;
+    padding: 2rem;
+    display: grid;
+    place-items: center;
+    background: var(--pozadina);
+    color: var(--tekst);
+    border-top: 12px solid var(--traka);
+    font-family: Georgia, "Times New Roman", serif;
+  }
+  h1 {
+    margin: 0;
+    font-size: clamp(1.75rem, 6vw, 4rem);
+    line-height: 1.2;
+    text-align: center;
+    text-wrap: balance;
+  }
+  .datum { color: var(--datum); }
+</style>
+</head>
+<body>
+<h1><span class="datum">22.12.2026</span> je danasnji datum</h1>
+</body>
 </html>
